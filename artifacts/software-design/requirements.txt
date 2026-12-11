@@ -1,0 +1,5 @@
+pymongo
+pandas
+dash
+dash-leaflet
+plotly
