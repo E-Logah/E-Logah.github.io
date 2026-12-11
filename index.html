@@ -1,28 +1,173 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ernest Logah | CS 499 ePortfolio</title>
-  <style>
-    body { font-family: Arial, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 16px; color: #222; line-height: 1.6; }
-    h1 { color: #1f3a5f; }
-    nav a { margin-right: 16px; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ernest Kofi Logah | Computer Science ePortfolio</title>
+<meta name="description" content="CS 499 Computer Science Capstone ePortfolio of Ernest Kofi Logah, Southern New Hampshire University. Security-focused software and database work.">
+<style>
+:root { --ink:#1b2330; --muted:#5b6575; --line:#dfe3ea; --bg:#f7f8fa; --card:#fff; --accent:#0b5cad; --accent-ink:#fff; --soft:#eaf2fb; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:72px; }
+body { margin:0; font:17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color:var(--ink); background:var(--bg); }
+nav { position:sticky; top:0; z-index:10; background:rgba(255,255,255,.96); border-bottom:1px solid var(--line); backdrop-filter:blur(6px); }
+nav .in { max-width:1000px; margin:0 auto; padding:0 20px; display:flex; gap:4px; align-items:center; overflow-x:auto; white-space:nowrap; }
+nav .brand { font-weight:700; margin-right:auto; padding:16px 8px 16px 0; }
+nav a { color:var(--muted); text-decoration:none; padding:16px 10px; font-size:15px; }
+nav a:hover, nav a:focus { color:var(--accent); }
+header { background:var(--card); border-bottom:1px solid var(--line); }
+header .in { max-width:1000px; margin:0 auto; padding:56px 20px 44px; }
+header h1 { font-size:40px; line-height:1.15; margin:0 0 8px; }
+header p.lead { font-size:20px; color:var(--muted); margin:0 0 20px; max-width:720px; }
+.tags span { display:inline-block; background:var(--soft); color:var(--accent); border-radius:999px; padding:4px 12px; margin:0 6px 6px 0; font-size:14px; font-weight:600; }
+main { max-width:1000px; margin:0 auto; padding:24px 20px 64px; }
+section { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:32px 36px; margin:24px 0; }
+section > h2 { margin:0 0 4px; font-size:28px; }
+.kicker { color:var(--accent); font-weight:700; text-transform:uppercase; letter-spacing:.06em; font-size:13px; margin:0 0 4px; }
+.sub { color:var(--muted); margin:0 0 20px; }
+h3 { font-size:20px; margin:28px 0 6px; }
+h4 { font-size:18px; margin:24px 0 6px; }
+p { margin:0 0 14px; }
+.links { display:flex; flex-wrap:wrap; gap:10px; margin:16px 0 8px; }
+.btn { display:inline-block; padding:9px 16px; border-radius:8px; border:1px solid var(--accent); color:var(--accent); text-decoration:none; font-weight:600; font-size:15px; }
+.btn.primary { background:var(--accent); color:var(--accent-ink); }
+.btn:hover { filter:brightness(.95); }
+table { width:100%; border-collapse:collapse; margin:12px 0 20px; font-size:15px; }
+th, td { text-align:left; vertical-align:top; padding:10px 12px; border-bottom:1px solid var(--line); }
+th { background:var(--bg); font-weight:700; }
+td:first-child { font-weight:600; white-space:nowrap; }
+.tablewrap { overflow-x:auto; }
+details { border:1px solid var(--line); border-radius:10px; padding:4px 18px; margin:16px 0; }
+summary { cursor:pointer; font-weight:700; padding:12px 0; }
+.video { position:relative; padding-top:56.25%; border-radius:10px; overflow:hidden; background:#000; }
+.video iframe { position:absolute; inset:0; width:100%; height:100%; border:0; }
+.note { background:var(--soft); border-radius:8px; padding:12px 16px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:16px; margin-top:12px; }
+.card { border:1px solid var(--line); border-radius:10px; padding:18px; }
+.card h3 { margin-top:0; font-size:18px; }
+.card a { color:var(--accent); font-weight:600; text-decoration:none; }
+footer { text-align:center; color:var(--muted); font-size:14px; padding:24px; }
+@media (max-width:640px) { section { padding:24px 20px; } header h1 { font-size:32px; } td:first-child { white-space:normal; } }
+</style>
 </head>
 <body>
-  <h1>Ernest Logah</h1>
-  <p>Computer Science, Southern New Hampshire University | Specialization: Cybersecurity</p>
-  <nav>
-    <a href="#about">About</a>
-    <a href="#artifacts">Artifacts</a>
-    <a href="#review">Code Review</a>
-  </nav>
-  <h2 id="about">Professional Self-Assessment</h2>
-  <p>Coming soon.</p>
-  <h2 id="artifacts">Artifacts and Narratives</h2>
-  <p>CS 340 Grazioso Salvare Dashboard: enhancements in progress.</p>
-  <h2 id="review">Code Review Video</h2>
-  <p>Coming soon.</p>
+<nav aria-label="Sections"><div class="in">
+  <span class="brand">Ernest Kofi Logah</span>
+  <a href="#self-assessment">Self-Assessment</a>
+  <a href="#code-review">Code Review</a>
+  <a href="#enhancement-one">Software Design</a>
+  <a href="#enhancement-two">Algorithms</a>
+  <a href="#enhancement-three">Databases</a>
+  <a href="#outcomes">Outcomes</a>
+</div></nav>
+
+<header><div class="in">
+  <p class="kicker">CS 499 Computer Science Capstone &middot; Southern New Hampshire University</p>
+  <h1>Ernest Kofi Logah</h1>
+  <p class="lead">Computer Science ePortfolio. I'm a security-focused developer who builds software and databases that work, scale, and can be trusted.</p>
+  <div class="tags"><span>Cybersecurity</span><span>Python</span><span>MongoDB</span><span>JavaScript / MEAN</span><span>Secure coding</span><span>Team leadership</span></div>
+  <div class="links">
+    <a class="btn primary" href="#self-assessment">Read my self-assessment</a>
+    <a class="btn" href="https://github.com/E-Logah" target="_blank" rel="noopener">GitHub profile</a>
+  </div>
+</div></header>
+
+<main>
+<section id="self-assessment">
+  <p class="kicker">Introduction</p>
+  <h2>Professional Self-Assessment</h2>
+  <p>When I started the Computer Science program at Southern New Hampshire University, I was already working full time in retail leadership. Today I am a food coach at Walmart, where I lead six team leads, and over almost two years I have completed my coursework around that schedule. The program, and this capstone in particular, has turned an interest in technology into a set of skills I can show, explain, and back up with working code. This ePortfolio is the evidence. It brings together my code review, three enhancements of a full-stack database application, and the narratives that explain what I learned. My career goal is cybersecurity, and I have built this portfolio around that goal: each enhancement asks not only whether the software works, but whether it can be trusted.</p>
+<h3>Collaborating in a Team Environment</h3>
+<p>Collaboration is something I practice every day before I ever open an editor. Leading six team leads has taught me to set clear expectations, divide work by responsibility, and give feedback that people can act on. I brought those habits into my coursework. In CS 465 Full Stack Development I, I built the Travlr Getaways MEAN-stack application using a software design document and separate GitHub branches for each module, merging work only after it was tested. That workflow is how real teams avoid overwriting each other&#x27;s work. In this capstone, my code review video applied the same thinking to my own code: I walked through the existing application the way I would for a teammate or manager, pointed out its weaknesses honestly, and laid out a plan that someone else could follow and challenge. I also kept every artifact in version control with commit history and a README, so a reviewer can see not just the final code but how it got there.</p>
+<h3>Communicating with Stakeholders</h3>
+<p>Good software starts with understanding what the people who depend on it actually need. In CS 340, the client was Grazioso Salvare, a company that trains rescue dogs. I had to translate a specification written in business language, such as which breeds, sexes, and ages suit water rescue, into exact database queries, and then present the results in a dashboard that a non-technical employee could use without training. At work, I do the same kind of translation in the other direction, explaining store goals and changes to my team in terms that make sense on the sales floor. For this ePortfolio I wrote for two audiences at once: the narratives and code comments are technical enough for a developer, while this self-assessment, the code review, and the before-and-after comparison tables are meant to be clear to a hiring manager who may not read the code.</p>
+<h3>Data Structures and Algorithms</h3>
+<p>My coursework gave me a practical understanding of how the choice of data structure and algorithm affects performance. The clearest example in this portfolio is the difference between scanning every record and using an index. The original dashboard searched the entire animal collection on every filter change. In my enhancements I designed a compound index that follows the equality, sort, range rule, so each rescue filter can use an index scan instead of a collection scan. I also moved paging and breed counts into the database with skip, limit, and an aggregation pipeline, so the amount of work grows with the size of one page of results instead of the whole data set. These are trade-off decisions, balancing memory, speed, and simplicity, and being able to explain them is as important as writing them.</p>
+<h3>Software Engineering and Databases</h3>
+<p>I approach software engineering as building things that other people can maintain. That means small modules with one job, clear names, documentation, consistent error handling, and tests. In the program I worked in Python and JavaScript and used MongoDB in two different stacks: through PyMongo in CS 340 and as part of the MEAN stack in CS 465. In this capstone I refactored the AnimalShelter CRUD module so it keeps its original interface while adding input validation, pagination, logging, and specific exceptions, and I wrote 30 automated unit tests that run without a live database. I also learned to treat the database as part of the design, not just a place to store data: a schema validator, well-chosen indexes, and least-privilege accounts are design decisions that make the whole system more reliable.</p>
+<h3>Security</h3>
+<p>Security is the thread that runs through my whole portfolio, and it is where I want to build my career. Courses such as IT 253 Computer Systems Security and CYB 210, where I configured and secured networks in Packet Tracer, taught me to think about how systems are attacked, not only how they are used. In my database enhancement I put that mindset into practice. I removed a hardcoded password from the application, replaced a single shared account with a read-only account and a limited editor account, blocked NoSQL operator injection with a whitelist of allowed fields and operators, refused update and delete requests that would affect every record, added server-side schema validation, and turned off debug mode so stack traces are not exposed in the browser. Each change answers a specific way the original could have been misused. Together they show defense in depth: if one layer fails, the next one still protects the data.</p>
+<h3>Meeting the Five Program Outcomes</h3>
+<p>Taken together, my work shows all five Computer Science program outcomes. I employed strategies for building collaborative environments through my code review, which was written for peers and a manager, through branch-based teamwork in CS 465, and through documentation and version history that let others review and build on my code. I designed and delivered professional-quality communication in my code review video, my narratives, this self-assessment, and an ePortfolio organized for both technical and non-technical readers. I designed and evaluated computing solutions using algorithmic principles when I chose an index structure, moved filtering, paging, and counting into the database, and weighed speed against memory and simplicity. I used well-founded and innovative techniques and tools, including the Model-View-Controller pattern, a modular CRUD class, MongoDB schema validation and aggregation, and automated unit testing, to deliver software that does what its users need. Finally, I developed a security mindset by finding real weaknesses in my own code, such as a hardcoded password, a shared all-purpose account, unvalidated queries, and unguarded mass updates, and closing each one with layered defenses.</p>
+<h3>Summary of the Artifacts in This ePortfolio</h3>
+<p>All three enhancements in this portfolio are built on one artifact: the Grazioso Salvare rescue-dog dashboard and its AnimalShelter CRUD module, which I originally built in CS 340 Client/Server Development using Python, MongoDB, and Dash. I chose to enhance a single artifact in all three categories because it lets a reader follow one application as it grows from a working class project into software that is better structured, more efficient, and more secure.</p>
+<p>The code review introduces the original application and my plan for improving it. Enhancement One, Software Design and Engineering, reorganizes the code into layered modules that follow the Model-View-Controller pattern, with environment-based configuration, logging, tests, and a README. Enhancement Two, Algorithms and Data Structures, adds pagination, caching, heap-based ranking of the best rescue candidates, and name normalization so results are produced more efficiently and reliably. Enhancement Three, Databases, hardens the data layer with validation, injection protection, least-privilege access, indexing, server-side paging, aggregation, and automated tests. Each section that follows includes the original code, the enhanced code, and a narrative explaining what I changed, why, and what I learned. Together they show the full range of skills I have developed in this program and the security-focused developer I intend to be.</p>
+  <div class="links"><a class="btn primary" href="docs/Professional_Self-Assessment.docx" target="_blank" rel="noopener">Download as Word</a></div>
+</section>
+
+<section id="code-review">
+  <p class="kicker">Milestone One</p>
+  <h2>Code Review</h2>
+  <p class="sub">A screencast walkthrough of the original Grazioso Salvare dashboard and CRUD module, recorded for peers and a manager. For each category it covers the existing functionality, an analysis against a review checklist, and the planned enhancements with the program outcomes they support.</p>
+  <div class="video"><iframe src="https://www.youtube.com/embed/NKUO6501lPU" title="Code review video" allowfullscreen loading="lazy"></iframe></div><div class="links"><a class="btn primary" href="https://youtu.be/NKUO6501lPU" target="_blank" rel="noopener">Watch on YouTube</a></div>
+  <h3>Enhancement plan from the code review</h3>
+  <div class="tablewrap"><table><thead><tr><th>Category</th><th>Planned enhancements</th><th>Outcomes</th></tr></thead><tbody>
+  <tr><td>Software Design and Engineering</td><td>Layered modules, environment-variable configuration, logging, tests, README</td><td>2, 4, 5</td></tr>
+  <tr><td>Algorithms and Data Structures</td><td>Pagination, caching, heap-based ranking, name normalization</td><td>3, 4</td></tr>
+  <tr><td>Databases</td><td>Indexes, projection, aggregation, schema validation, least-privilege users</td><td>3, 4, 5</td></tr>
+  </tbody></table></div>
+</section>
+
+<section id="artifact">
+  <p class="kicker">The Artifact</p>
+  <h2>Grazioso Salvare Rescue-Dog Dashboard</h2>
+  <p>Originally built in CS 340 Client/Server Development, this application connects a Python CRUD module to a MongoDB database of Austin Animal Center outcome records. A Dash dashboard lets Grazioso Salvare staff filter dogs by rescue type (water, mountain or wilderness, and disaster or individual tracking), view matching records in a data table, see the breed mix, and locate a selected animal on a map. I enhanced this one artifact in all three categories so you can follow it from a working class project to well-structured, efficient, and secure software.</p>
+  <div class="links"><a class="btn primary" href="https://github.com/E-Logah/E-Logah.github.io/blob/main/artifacts/original/CRUD_Python_Module.py" target="_blank" rel="noopener">Original CRUD module</a><a class="btn" href="https://github.com/E-Logah/E-Logah.github.io/blob/main/artifacts/original/ProjectTwoDashboard.ipynb" target="_blank" rel="noopener">Original dashboard notebook</a><a class="btn" href="https://github.com/E-Logah/E-Logah.github.io/tree/main/artifacts/original" target="_blank" rel="noopener">All original files</a></div>
+</section>
+
+<section id="enhancement-one">
+  <p class="kicker">Enhancement One</p>
+  <h2>Software Design and Engineering</h2>
+  <p>This enhancement reorganizes the application into layered modules that follow the Model-View-Controller pattern: MongoDB and the CRUD module are the model, the Dash layout is the view, and the callbacks are the controller. Configuration moves into environment variables instead of hardcoded values, print statements are replaced with logging, automated tests are added, and a README documents how to set up and run the project.</p>
+  <div class="links"><a class="btn primary" href="https://github.com/E-Logah/E-Logah.github.io/tree/main/artifacts/enhanced" target="_blank" rel="noopener">Enhanced code</a><a class="btn" href="https://github.com/E-Logah/E-Logah.github.io/tree/main/artifacts/original" target="_blank" rel="noopener">Original code</a></div>
+</section>
+
+<section id="enhancement-two">
+  <p class="kicker">Enhancement Two</p>
+  <h2>Algorithms and Data Structures</h2>
+  <p>This enhancement improves how the application searches, filters, and organizes the animal data. Pagination returns results one page at a time instead of loading every record, caching avoids repeating the same query, a heap-based ranking surfaces the best-matching candidates for each rescue type without sorting the whole result set, and name normalization cleans inconsistent values (such as the truncated "Doberman Pinsch" breed name) so filters match reliably.</p>
+  <div class="links"><a class="btn primary" href="https://github.com/E-Logah/E-Logah.github.io/blob/main/artifacts/enhanced/rescue_queries.py" target="_blank" rel="noopener">Rescue filter module</a><a class="btn" href="https://github.com/E-Logah/E-Logah.github.io/tree/main/artifacts/enhanced" target="_blank" rel="noopener">Enhanced code</a></div>
+</section>
+
+<section id="enhancement-three">
+  <p class="kicker">Enhancement Three</p>
+  <h2>Databases</h2>
+  <p class="sub">Hardening the data layer: validation, injection protection, least privilege, indexing, server-side paging, aggregation, and automated tests.</p>
+  <div class="links"><a class="btn primary" href="https://github.com/E-Logah/E-Logah.github.io/blob/main/artifacts/enhanced/CRUD_Python_Module.py" target="_blank" rel="noopener">Enhanced CRUD module</a><a class="btn" href="https://github.com/E-Logah/E-Logah.github.io/blob/main/artifacts/enhanced/ProjectTwoDashboard_Enhanced.ipynb" target="_blank" rel="noopener">Enhanced dashboard</a><a class="btn" href="https://github.com/E-Logah/E-Logah.github.io/blob/main/artifacts/enhanced/database_setup.js" target="_blank" rel="noopener">Database setup script</a><a class="btn" href="https://github.com/E-Logah/E-Logah.github.io/blob/main/artifacts/enhanced/tests/test_crud.py" target="_blank" rel="noopener">Unit tests</a></div>
+  <h3>What changed</h3>
+  <div class="tablewrap"><table><thead><tr><th>Area</th><th>CS 340 original</th><th>Enhanced</th></tr></thead><tbody><tr><td>Credentials</td><td>Username and password hardcoded in the notebook</td><td>Read from environment variables; never in source or on GitHub</td></tr><tr><td>Database accounts</td><td>One shared aacuser account</td><td>Read-only dashboard_reader and a limited aac_editor role</td></tr><tr><td>Input handling</td><td>Only checked that input was a dictionary</td><td>Field and operator whitelist with type checks; blocks $where, $function, $expr, $regex</td></tr><tr><td>Server-side rules</td><td>None</td><td>$jsonSchema validator rejects bad documents from any client</td></tr><tr><td>update()</td><td>update_many with any filter, including {} (every document)</td><td>Empty filter refused; single document by default; only $set, $unset, $inc</td></tr><tr><td>Reading data</td><td>Whole result set loaded into pandas</td><td>Projection, sorting, and pagination done by MongoDB</td></tr><tr><td>Performance</td><td>Collection scan for every rescue filter</td><td>Compound index rescue_filter_idx (equality fields, then age range)</td></tr><tr><td>Breed chart</td><td>Counted in pandas from rows already in the browser</td><td>Aggregation pipeline over all matching records</td></tr><tr><td>Errors</td><td>print() then return False, [] or 0</td><td>Logging plus specific exceptions</td></tr><tr><td>Testing</td><td>Manual checks in Jupyter</td><td>30 automated unit tests</td></tr></tbody></table></div>
+  <details open>
+    <summary>Narrative: Enhancement Three, Databases</summary>
+    <h4>Artifact Description</h4>
+<p>The artifact for this enhancement is the Grazioso Salvare rescue-dog dashboard and the AnimalShelter CRUD module that sits underneath it. I built it in CS 340 Client/Server Development last semester. It has two parts: CRUD_Python_Module.py, a Python class that connects to a MongoDB database named &quot;aac,&quot; which holds the Austin Animal Center outcome records, and ProjectTwoDashboard.ipynb, a Dash dashboard that ran in Jupyter on Codio. The CRUD module handles creating, reading, updating, and deleting animal records, and the dashboard uses it to let Grazioso Salvare staff filter dogs by rescue type (water, mountain or wilderness, and disaster or individual tracking), view the matching records in a data table, see a breed chart, and locate a selected animal on a map.</p>
+<h4>Justification for Inclusion</h4>
+<p>I chose this artifact because it is the most complete database work I have done in the program, and because my specialization is cybersecurity. A database application is where a security mindset matters most: it is the layer that holds the data an attacker actually wants. When I did my code review earlier in this course, I found that the original version worked but trusted almost everything it was given. The username and password were hardcoded in the notebook, and the dashboard connected with the same shared aacuser account used for everything else. The CRUD methods only checked that their input was a dictionary before passing it straight to PyMongo, so any operator, including ones that run code on the server, would have been accepted if the module were reused behind a web form or an API. The update method always ran update_many and would accept an empty filter, which in MongoDB means &quot;every document.&quot; Errors were printed and then hidden behind False, an empty list, or zero, so a failed query looked the same as a query with no results. Each of those is the kind of design flaw that a working demo hides and a real deployment exposes, so the artifact gave me a clear way to show growth. In my CS 340 reflection I even wrote that next time I would create indexes on frequently queried fields and secure access with least privilege; this enhancement is where I actually did it.</p>
+<p>The enhancement focused on the data layer. The specific components that show my skills are:</p>
+<p><strong>Input validation and injection defense. </strong>The enhanced CRUD_Python_Module.py checks every document, filter, and update against a whitelist of known fields and allowed operators, and type-checks each value. Keys that begin with &quot;$&quot; or contain a dot are rejected, and dangerous operators such as $where, $function, $expr, and $regex are blocked. This closes the NoSQL operator-injection path, where a user sends {&quot;$ne&quot;: &quot;&quot;} instead of a value to match every record.</p>
+<p><strong>Least privilege and secret handling. </strong>Credentials now come from environment variables, so no password lives in source code or on GitHub. A mongosh setup script replaces the single shared account with two custom roles: a read-only account for the public dashboard and an editor account that can only find, insert, update, and remove documents in the animals collection.</p>
+<p><strong>Defense in depth at the server. </strong>The same script adds a $jsonSchema validator to the collection, so MongoDB itself rejects malformed records even if some other client skips the Python checks.</p>
+<p><strong>Safer write operations. </strong>Update now refuses an empty filter, as delete already did in the original. Both methods change a single document by default, and changing many documents is an explicit choice instead of the only behavior. Updates are limited to $set, $unset, and $inc on known fields. I also moved the rescue filters out of the notebook into their own module; in the original, an unknown filter value silently fell back to an empty filter and returned the whole collection, and now it raises an error. The dashboard also runs with debug mode off so stack traces are not shown in the browser.</p>
+<p><strong>Query performance. </strong>I added a compound index on animal type, sex, breed, and age in weeks, ordered with the equality fields first and the range field last. Each rescue filter now uses that index instead of scanning the full collection. The read method supports projection, sorting, and pagination, and the dashboard table uses server-side paging, so only one page of results leaves the database at a time instead of the entire collection being loaded into pandas.</p>
+<p><strong>Server-side analytics. </strong>The breed pie chart used to be counted in pandas from the rows already sent to the browser. It is now built by an aggregation pipeline ($match, $group, $sort, $limit) that runs inside MongoDB over every matching record and returns only the top ten breeds, with the rest grouped as Other.</p>
+<p><strong>Reliability and testing. </strong>Errors are logged and raised as specific exceptions instead of being printed and ignored, and I wrote 30 unit tests that run against a fake collection, so the validation rules can be checked without a live database. All of them pass.</p>
+<h4>Course Outcomes</h4>
+<p>In my Module One code review I planned for this enhancement to address three program outcomes: designing and evaluating computing solutions while managing trade-offs, using well-founded and innovative techniques and tools to implement computing solutions, and developing a security mindset that anticipates adversarial exploits and protects the privacy and security of data. I believe I met all three. The indexes, projection, aggregation pipeline, and schema validator are standard, well-founded database techniques applied to a real performance and design problem. They also required trade-off decisions: choosing the order of fields in the compound index, using &quot;moderate&quot; instead of &quot;strict&quot; schema validation so the legacy CSV rows would not break, and capping page size to balance usability against load. The validation layer, least-privilege roles, removal of hardcoded secrets, and the guards on mass updates and deletes each answer a specific way the original could have been attacked or misused. My outcome-coverage plan did not change; every item listed for databases in my code review is now implemented.</p>
+<h4>Reflection on the Enhancement Process</h4>
+<p>The biggest thing I learned is that a database application has to defend itself at more than one layer. In CS 340 I thought of the CRUD module as a convenience wrapper: it made PyMongo calls shorter. Working on this enhancement I started to see it as a gatekeeper. If the Python layer validates input, the database enforces a schema, and the account the dashboard uses can only read, then a mistake in any one layer does not turn into a breach or a lost collection. That idea of defense in depth is something I had read about in my security courses, and this was the first time I applied it to my own code.</p>
+<p>I also learned how much performance depends on design decisions that are invisible when the data set is small. The original dashboard felt fast because the data fit in memory, but it was reading every record on every click. Learning the equality, sort, range rule for compound indexes and checking the results with explain() showed me why the order of fields matters, and moving the paging and chart counts into MongoDB made the application scale with the database instead of with the laptop running it.</p>
+<p>There were several challenges. The first was deciding how strict validation should be. If I blocked too much, legitimate dashboard queries would fail; if I blocked too little, injection would still be possible. I settled on a whitelist instead of a blacklist, because it is safer to list what is allowed than to guess every dangerous input. A second challenge was the existing data: imported CSV rows do not all match a clean schema, so I used moderate validation so old records stay readable while every new insert and update is checked. A third challenge was testing. I did not want my tests to depend on a running MongoDB server, so I wrote them against a fake collection that records how it is called. That pushed me to separate the validation logic into small pure functions, which made the code easier to read as well as easier to test.</p>
+<p>Overall, this enhancement changed how I think about databases. I now start from the question of what the data layer should refuse, not only what it should do, and that is the habit I want to carry into a cybersecurity career.</p>
+    <div class="links"><a class="btn primary" href="docs/Enhancement3_Databases_Narrative.docx" target="_blank" rel="noopener">Download narrative as Word</a></div>
+  </details>
+</section>
+
+<section id="outcomes">
+  <p class="kicker">Program Outcomes</p>
+  <h2>How This Portfolio Meets the Five Outcomes</h2>
+  <div class="tablewrap"><table><thead><tr><th>Program outcome</th><th>Evidence</th><th>Where</th></tr></thead><tbody><tr><td>Collaborative environments</td><td>Code review walkthrough, version control with documented commits, README written for reviewers</td><td>Code review, all enhancements</td></tr><tr><td>Professional communication</td><td>Narratives, code comments, before-and-after tables, this self-assessment</td><td>All</td></tr><tr><td>Algorithmic design and trade-offs</td><td>Pagination, caching, heap-based ranking, name normalization, compound index design, server-side aggregation</td><td>Enhancements Two and Three</td></tr><tr><td>Well-founded and innovative techniques</td><td>Layered MVC modules, environment-based configuration, logging, schema validation, automated tests</td><td>All three enhancements</td></tr><tr><td>Security mindset</td><td>No hardcoded secrets, injection protection, least privilege, guarded writes, debug off</td><td>Enhancements One and Three</td></tr></tbody></table></div>
+</section>
+</main>
+
+<footer>&copy; 2026 Ernest Kofi Logah &middot; Southern New Hampshire University CS 499 &middot; <a href="https://github.com/E-Logah/E-Logah.github.io">Source on GitHub</a></footer>
 </body>
 </html>
