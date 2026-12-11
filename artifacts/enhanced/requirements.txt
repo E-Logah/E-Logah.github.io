@@ -1,0 +1,5 @@
+pymongo>=4.6
+dash>=2.14
+jupyter-dash>=0.4
+dash-leaflet>=1.0
+plotly>=5.18
